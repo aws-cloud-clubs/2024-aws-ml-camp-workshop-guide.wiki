@@ -36,7 +36,7 @@ AcadeML Research Tool은 이제 우리나라 모든 대학교에 배포할 준�
 1.  VS Code 실행 후 좌측 사이드바에서 Source Control 아이콘을 클릭합니다. 이 Source Control이 VS Code 안에서 레포지토리를 클론할 수 있게 해줍니다.
 2.  Clone Repository 버튼을 클릭합니다. 이 버튼은 Command Palette를 열어 해당 Repository의 URL을 입력하도록 합니다.
 3.  `https://github.com/build-on-aws/building-a-machine-learning-enabled-web-app`을 입력합니다.
-    ![URL 입력 후 클릭](images/img_lab1_CloneRepo.png)
+    ![URL 입력 후 클릭](https://github.com/aws-cloud-clubs/2024-aws-ml-camp-workshop-guide/blob/main/images/img_lab1_CloneRepo.png?raw=true)
 4.  클론한 레포지토리가 저장될 폴더를 선택합니다. 이 폴더가 프로젝트 폴더가 됩니다.
     1. 클론할 때 VS Code는 `building-a-machine-learning-enabled-web-app`이라는 폴더를 생성합니다. 이 폴더 안에 클론한 앱 파일들이 들어있습니다.
     2. 몇몇 워크샵 참가자들 중 클라우드 동기화 폴더(ex. DropBox, OneDrive, iCloud...) 안에 저장하신 분들은 문제가 생길 가능성이 있으니, 가급적 **로컬 폴더**를 선택해주세요.
@@ -45,7 +45,7 @@ AcadeML Research Tool은 이제 우리나라 모든 대학교에 배포할 준�
 6.  이제, 알맞은 브랜치로 들어가 봅시다. VS Code 좌측 사이드바의 Source Control 버튼을 누르고, `main` or `mainline` 브랜치 이름을 클릭해주세요.
     1. 클릭하면 명령 팔레트에서 해당 레포의 브랜치 목록들을 볼 수 있습니다.
     2. `origin/start-lab` or `start-lab`을 선택해주세요. 이제 현재 브랜치가 `start-lab`으로 바뀐 것을 볼 수 있습니다.
-       ![main 브랜치 클릭 후 origin/start-lab 클릭](images/img_lab1_branch.png)
+       ![main 브랜치 클릭 후 origin/start-lab 클릭](https://github.com/aws-cloud-clubs/2024-aws-ml-camp-workshop-guide/blob/main/images/img_lab1_branch.png?raw=true)
 7.  명령 팔레트에서 `Run Task`를 실행해 Dependencies들을 설치합니다. 명령 팔레트를 시작하기 위해선, F1 키나 CTRL+SHIFT+P (mac은 CMD+SHIFT+P)를 눌러줍니다. 팔레트에서 `Tasks: Run Task`를 입력 후 Enter키를 눌러주세요.
     1. 명령 팔레트는 `run tasks`를 위한 도구들을 나열합니다. `npm`을 선택 후 `npm: install`을 선택해주세요.
 8.  설치가 완료되었으면, 이제 처음으로 App을 실행해 볼 시간입니다! 1) `Run Task` -> `npm` -> `npm: dev`을 선택해주세요. 2) 만약 세부 옵션을 선택하는 창이 나온다면, 가장 위의 것을 선택해주세요. 3) 이것은 VS Code 내에서 새로운 터미널 프로세스를 실행시키고, 잠시 후 터미널에선 다음과 같은 메세지가 나타날 것입니다.
@@ -82,11 +82,12 @@ App에 본격적인 ML 코드를 작성하기 전에, 우선 AcadeML App UI를 �
 5. `Detect Labels`버튼을 통해 Object Labeling을 위한 사진 전송을 할 수 있습니다.
 6. `Detect Text`버튼을 통해 Text Recognition을 위한 사진 전송을 할 수 있습니다.
 7. `LABELS` or `TEXT` 버튼을 클릭하여 이미지 분석 후의 결과물을 확인해보세요.
-   ![기본 App UI](images/img_lab1_BasicAppUI.png)
+   ![기본 App UI](https://github.com/aws-cloud-clubs/2024-aws-ml-camp-workshop-guide/blob/main/images/img_lab1_BasicAppUI.png?raw=true)
 
 위의 단계를 밟아오면서 각 기능들이 제대로 동작하는지 확인해보세요.
 아직 Machine Learning 코드를 작성하여 배포하지 않았기 때문에, `Detect Labels`, `Detect Text` 버튼을 클릭하면 해당 기능들이 아직 구현되지 않았다는 경고창을 보게 됩니다.
-![아직 구현되지 않았다는 경고창](images/img_lab1_notImplAlert.png)
+
+![아직 구현되지 않았다는 경고창](https://github.com/aws-cloud-clubs/2024-aws-ml-camp-workshop-guide/blob/main/images/img_lab1_notImplAlert.png?raw=true)
 
 이제 이 기능들을 구현해볼 시간입니다. VS Code로 돌아가시죠!
 
