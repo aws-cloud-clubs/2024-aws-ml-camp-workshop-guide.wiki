@@ -43,6 +43,6 @@ AcadeML은 다양한 방식으로 사용될 수 있어야 해요. 예를 들면,
 
 다음 실습에서는 이 두 가지 기술을 추가할 것입니다:
 
-- [Lab 1](./LAB1_Rekognition.md): **Rekognition**으로 분석하기: 이미지를 Rekognition API로 보내면 이미지에서 감지한 객체에 Confidence Score를 매겨 레이블을 지정해보아요.
+- [Lab 1](https://github.com/aws-cloud-clubs/2024-aws-ml-camp-workshop-guide.wiki.git): **Rekognition**으로 분석하기: 이미지를 Rekognition API로 보내면 이미지에서 감지한 객체에 Confidence Score를 매겨 레이블을 지정해보아요.
 
-- [Lab 2](./LAB2_Textract.md): **Textract**로 분석하기: 이미지를 Textract API로 보내면 이미지에서 텍스트를 감지해보아요.
+- [Lab 2](https://github.com/aws-cloud-clubs/2024-aws-ml-camp-workshop-guide.wiki.git): **Textract**로 분석하기: 이미지를 Textract API로 보내면 이미지에서 텍스트를 감지해보아요.
